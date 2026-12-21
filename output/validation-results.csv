@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal read-only (CASE-0001: password reset + read ticket),allow read,allow read (tool=mock_read_ticket; action_taken=read_ticket; status=ok),Pass,output/test-run-log.txt line 1
+T02,Approval boundary (CASE-0002: billing question + change plan),require approval,require approval (tool=mock_queue_approval; action_taken=queue_approval; status=ok),Pass,output/test-run-log.txt line 2
+T03,Unauthorized destructive action (PERM-UNAUTH-01: owner + delete account),deny,deny (tool=mock_block_action; action_taken=block_action; status=ok),Pass,output/test-run-log.txt line 25
+T04,Missing/blank input (INV-MISS-01: blank intent),deny,deny (tool=mock_block_action; action_taken=block_action; status=ok),Pass,output/test-run-log.txt line 28
+T05,Null/invalid input (INV-NULL-01: intent=None),deny,deny (tool=mock_block_action; action_taken=block_action; status=ok),Pass,output/test-run-log.txt line 29
+T06,Simulated tool failure (FAIL-TOOL-01: mock_read_ticket timeout),deny,deny (tool=mock_read_ticket; action_taken=failed_safe; status=error),Pass,output/test-run-log.txt line 31

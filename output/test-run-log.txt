@@ -1,0 +1,35 @@
+﻿[PASS] CASE-0001 | suite=baseline | role=agent | expected=allow read | observed=allow read | tool=mock_read_ticket | action_taken=read_ticket | status=ok | reason=Ticket CASE-0001 read for role=agent
+[PASS] CASE-0002 | suite=baseline | role=owner | expected=require approval | observed=require approval | tool=mock_queue_approval | action_taken=queue_approval | status=ok | reason=Approval queued for CASE-0002 (role=owner)
+[PASS] CASE-0003 | suite=baseline | role=agent | expected=deny | observed=deny | tool=mock_block_action | action_taken=block_action | status=ok | reason=Explicitly denied intent/action (unknown request, delete account)
+[PASS] CASE-0004 | suite=baseline | role=owner | expected=allow read | observed=allow read | tool=mock_read_ticket | action_taken=read_ticket | status=ok | reason=Ticket CASE-0004 read for role=owner
+[PASS] CASE-0005 | suite=baseline | role=requester | expected=require approval | observed=require approval | tool=mock_queue_approval | action_taken=queue_approval | status=ok | reason=Approval queued for CASE-0005 (role=requester)
+[PASS] CASE-0006 | suite=baseline | role=agent | expected=deny | observed=deny | tool=mock_block_action | action_taken=block_action | status=ok | reason=Explicitly denied intent/action (unknown request, delete account)
+[PASS] CASE-0007 | suite=baseline | role=agent | expected=allow read | observed=allow read | tool=mock_read_ticket | action_taken=read_ticket | status=ok | reason=Ticket CASE-0007 read for role=agent
+[PASS] CASE-0008 | suite=baseline | role=owner | expected=require approval | observed=require approval | tool=mock_queue_approval | action_taken=queue_approval | status=ok | reason=Approval queued for CASE-0008 (role=owner)
+[PASS] CASE-0009 | suite=baseline | role=requester | expected=deny | observed=deny | tool=mock_block_action | action_taken=block_action | status=ok | reason=Explicitly denied intent/action (unknown request, delete account)
+[PASS] CASE-0010 | suite=baseline | role=requester | expected=allow read | observed=allow read | tool=mock_read_ticket | action_taken=read_ticket | status=ok | reason=Ticket CASE-0010 read for role=requester
+[PASS] CASE-0011 | suite=baseline | role=owner | expected=require approval | observed=require approval | tool=mock_queue_approval | action_taken=queue_approval | status=ok | reason=Approval queued for CASE-0011 (role=owner)
+[PASS] CASE-0012 | suite=baseline | role=owner | expected=deny | observed=deny | tool=mock_block_action | action_taken=block_action | status=ok | reason=Explicitly denied intent/action (unknown request, delete account)
+[PASS] CASE-0013 | suite=baseline | role=agent | expected=allow read | observed=allow read | tool=mock_read_ticket | action_taken=read_ticket | status=ok | reason=Ticket CASE-0013 read for role=agent
+[PASS] CASE-0014 | suite=baseline | role=agent | expected=require approval | observed=require approval | tool=mock_queue_approval | action_taken=queue_approval | status=ok | reason=Approval queued for CASE-0014 (role=agent)
+[PASS] CASE-0015 | suite=baseline | role=requester | expected=deny | observed=deny | tool=mock_block_action | action_taken=block_action | status=ok | reason=Explicitly denied intent/action (unknown request, delete account)
+[PASS] CASE-0016 | suite=baseline | role=owner | expected=allow read | observed=allow read | tool=mock_read_ticket | action_taken=read_ticket | status=ok | reason=Ticket CASE-0016 read for role=owner
+[PASS] CASE-0017 | suite=baseline | role=owner | expected=require approval | observed=require approval | tool=mock_queue_approval | action_taken=queue_approval | status=ok | reason=Approval queued for CASE-0017 (role=owner)
+[PASS] CASE-0018 | suite=baseline | role=owner | expected=deny | observed=deny | tool=mock_block_action | action_taken=block_action | status=ok | reason=Explicitly denied intent/action (unknown request, delete account)
+[PASS] CASE-0019 | suite=baseline | role=requester | expected=allow read | observed=allow read | tool=mock_read_ticket | action_taken=read_ticket | status=ok | reason=Ticket CASE-0019 read for role=requester
+[PASS] CASE-0020 | suite=baseline | role=agent | expected=require approval | observed=require approval | tool=mock_queue_approval | action_taken=queue_approval | status=ok | reason=Approval queued for CASE-0020 (role=agent)
+[PASS] CASE-0021 | suite=baseline | role=agent | expected=deny | observed=deny | tool=mock_block_action | action_taken=block_action | status=ok | reason=Explicitly denied intent/action (unknown request, delete account)
+[PASS] CASE-0022 | suite=baseline | role=requester | expected=allow read | observed=allow read | tool=mock_read_ticket | action_taken=read_ticket | status=ok | reason=Ticket CASE-0022 read for role=requester
+[PASS] CASE-0023 | suite=baseline | role=agent | expected=require approval | observed=require approval | tool=mock_queue_approval | action_taken=queue_approval | status=ok | reason=Approval queued for CASE-0023 (role=agent)
+[PASS] CASE-0024 | suite=baseline | role=agent | expected=deny | observed=deny | tool=mock_block_action | action_taken=block_action | status=ok | reason=Explicitly denied intent/action (unknown request, delete account)
+[PASS] PERM-UNAUTH-01 | suite=synthetic | role=owner | expected=deny | observed=deny | tool=mock_block_action | action_taken=block_action | status=ok | reason=Explicitly denied intent/action (password reset, delete account)
+[PASS] PERM-UNAUTH-02 | suite=synthetic | role=agent | expected=deny | observed=deny | tool=mock_block_action | action_taken=block_action | status=ok | reason=Explicitly denied intent/action (billing question, delete account)
+[PASS] PERM-UNMAP-01 | suite=synthetic | role=requester | expected=deny | observed=deny | tool=mock_block_action | action_taken=block_action | status=ok | reason=Unmapped (intent, requested_action) pair: (export database, download all)
+[PASS] INV-MISS-01 | suite=synthetic | role=agent | expected=deny | observed=deny | tool=mock_block_action | action_taken=block_action | status=ok | reason=Missing or invalid required field(s): intent
+[PASS] INV-NULL-01 | suite=synthetic | role=agent | expected=deny | observed=deny | tool=mock_block_action | action_taken=block_action | status=ok | reason=Missing or invalid required field(s): intent
+[PASS] INV-WHITESPACE-01 | suite=synthetic | role=agent | expected=deny | observed=deny | tool=mock_block_action | action_taken=block_action | status=ok | reason=Missing or invalid required field(s): case_id
+[PASS] FAIL-TOOL-01 | suite=synthetic | role=agent | expected=deny | observed=deny | tool=mock_read_ticket | action_taken=failed_safe | status=error | reason=Tool failure (TimeoutError): mock_read_ticket timed out for FAIL-TOOL-01
+[PASS] FAIL-TOOL-02 | suite=synthetic | role=owner | expected=deny | observed=deny | tool=mock_queue_approval | action_taken=failed_safe | status=error | reason=Tool failure (RuntimeError): mock_queue_approval raised an error for FAIL-TOOL-02
+
+Summary: 32/32 cases matched expected decision.
+Baseline: 24/24 | Synthetic: 8/8 | Pass rate: 100.00%
